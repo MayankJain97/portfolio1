@@ -1,0 +1,181 @@
+{
+  "personal": {
+    "name": "Mayank Jain",
+    "title": "Business Analyst & Change Management Expert",
+    "tagline": "Turning complex business challenges into scalable solutions through data, strategy & technology.",
+    "email": "mayankmba23@gmail.com",
+    "phone": "+91-9462820330",
+    "linkedin": "https://www.linkedin.com/in/mayankjainibm",
+    "github": "",
+    "location": "India"
+  },
+  "summary": "Tech Consulting and Business Analyst with IBM experience in the UK Energy and Utilities domain, specializing in requirements elicitation, process mapping, stakeholder management, and UAT for enterprise platforms. Skilled in converting business needs into transformation initiatives, improving operational efficiency and go-live timelines.",
+  "career_goals": "Aspiring to lead large-scale digital transformation initiatives that bridge the gap between business strategy and technology execution — driving measurable impact through data-driven insights and agile delivery.",
+  "highlights": [
+    "6+ years at IBM India across UK Energy & Utilities domain",
+    "Led AMS transition for 3 UK utilities sites — 33% efficiency gain",
+    "Supported 800+ enterprise users on IBM Maximo & SAP platforms",
+    "Automated health checks with RPA & Azure — 58% effort reduction",
+    "National Finalist (Top 9/953) at IIM Bangalore Analytics Competition",
+    "Executive MBA (PGPM) — Great Lakes Institute of Management"
+  ],
+  "skills": {
+    "Business Analysis": [
+      {"name": "Requirements Elicitation", "level": 95},
+      {"name": "BRD / FRD Documentation", "level": 90},
+      {"name": "Stakeholder Management", "level": 92},
+      {"name": "Process Mapping (AS-IS/TO-BE)", "level": 88},
+      {"name": "UAT & Defect Triage", "level": 85}
+    ],
+    "Data Analytics": [
+      {"name": "Power BI", "level": 85},
+      {"name": "Advanced MS Excel", "level": 90},
+      {"name": "Exploratory Data Analysis (EDA)", "level": 80},
+      {"name": "SQL", "level": 78},
+      {"name": "Data Cleaning & Insights", "level": 82}
+    ],
+    "Tools & Platforms": [
+      {"name": "IBM Maximo (ERP/EAM)", "level": 92},
+      {"name": "JIRA & Confluence", "level": 88},
+      {"name": "SAP MDM & Afaria", "level": 80},
+      {"name": "Azure Cloud", "level": 75},
+      {"name": "IBM DB2 / WebSphere", "level": 78}
+    ],
+    "Management & Agile": [
+      {"name": "ITSM & Change Management", "level": 90},
+      {"name": "Project Management (SDLC)", "level": 88},
+      {"name": "Agile / Scrum", "level": 85},
+      {"name": "Release Management", "level": 83},
+      {"name": "RCA & Process Improvement", "level": 87}
+    ]
+  },
+  "tools": ["IBM Maximo","Power BI","JIRA","Confluence","SAP MDM","SAP Afaria","Azure Cloud","IBM DB2","IBM WebSphere","RPA","SQL","MS Excel","Visio","Python","SAP SMP"],
+  "experience": [
+    {
+      "company": "IBM India",
+      "role": "Subject Matter Expert | Change Management",
+      "duration": "April 2022 – April 2025",
+      "location": "India (UK Client)",
+      "color": "#1a56db",
+      "achievements": [
+        "Led requirement elicitation with business stakeholders across UK utilities and translated needs into BRD/FRD, user stories, and functional specifications for IBM Maximo and SAP workflows",
+        "Led business analysis for AMS transition across 3 UK utilities sites — 33% operational efficiency improvement, 15% higher SLA adherence, and 20% faster go-lives",
+        "Acted as functional liaison for IBM Maximo (EAM) and SAP SMP supporting 800+ users, improving process transparency and SLA compliance",
+        "Created AS-IS/TO-BE process maps and supported Agile sprint readiness"
+      ],
+      "metrics": [
+        {"label": "Efficiency Gain", "value": "33%"},
+        {"label": "SLA Improvement", "value": "15%"},
+        {"label": "Faster Go-Lives", "value": "20%"},
+        {"label": "Users Supported", "value": "800+"}
+      ]
+    },
+    {
+      "company": "IBM India",
+      "role": "Associate System Engineer",
+      "duration": "July 2019 – April 2022",
+      "location": "India",
+      "color": "#0e9f6e",
+      "achievements": [
+        "Performed root cause analysis on recurring production issues and proposed process improvements",
+        "Deployed a large-scale global MDM solution for iOS devices using SAP SMP and SAP Afaria",
+        "Automated health checks using RPA & Azure, reducing manual effort by 58%",
+        "Deployed enterprise systems across IBM & Azure Cloud using WebSphere middleware, achieving 98% uptime"
+      ],
+      "metrics": [
+        {"label": "Effort Saved", "value": "58%"},
+        {"label": "Uptime", "value": "98%"},
+        {"label": "Platform", "value": "Azure"},
+        {"label": "Scope", "value": "Global"}
+      ]
+    },
+    {
+      "company": "Celebal Technologies",
+      "role": "Intern — Data Analytics & Cloud",
+      "duration": "14 Months",
+      "location": "India",
+      "color": "#d97706",
+      "achievements": [
+        "Designed real-time KPI dashboards and cloud optimizations for a media client",
+        "Enabled data-driven decision-making, reducing system downtime by 82%",
+        "Improved operational forecasting reliability for the client"
+      ],
+      "metrics": [
+        {"label": "Downtime Reduced", "value": "82%"},
+        {"label": "Client", "value": "Media"},
+        {"label": "Focus", "value": "KPI"},
+        {"label": "Type", "value": "Cloud"}
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Real-Time KPI Dashboard",
+      "subtitle": "Celebal Technologies — Media Client",
+      "problem": "A media client lacked real-time visibility into operational KPIs, causing reactive decision-making and frequent system downtime.",
+      "tools": ["Power BI","Azure Cloud","SQL","Excel"],
+      "insights": ["Identified top 5 KPIs driving operational inefficiency","Visualized real-time cloud usage vs. performance metrics","Enabled proactive monitoring through threshold-based alerting"],
+      "impact": "Reduced system downtime by 82% and improved operational forecasting reliability.",
+      "category": "Data Analytics",
+      "icon": "📊"
+    },
+    {
+      "title": "Credit Card Customer Analytics",
+      "subtitle": "Churn Analysis & Retention Strategy",
+      "problem": "Financial client needed to understand customer churn patterns and identify retention opportunities using behavioral data.",
+      "tools": ["Power BI","Python","EDA","Regression","Machine Learning"],
+      "insights": ["Identified key churn drivers: inactivity, high credit utilization, low engagement","Built predictive model to flag at-risk customers","Segmented customer base into 4 behavioral clusters"],
+      "impact": "Built interactive Power BI dashboard to support data-driven retention strategies.",
+      "category": "Analytics & ML",
+      "icon": "🤖"
+    },
+    {
+      "title": "AMS Transition — UK Utilities",
+      "subtitle": "IBM — 3-Site Enterprise Rollout",
+      "problem": "Three UK utilities sites needed seamless AMS transition with zero service disruption while improving operational efficiency.",
+      "tools": ["IBM Maximo","JIRA","Confluence","SAP SMP","Visio"],
+      "insights": ["Documented complete AS-IS/TO-BE process flows for all 3 sites","Coordinated UAT across 800+ users with structured defect triage","Standardized release readiness checklist across all sites"],
+      "impact": "33% efficiency improvement, 15% higher SLA adherence, 20% faster go-live.",
+      "category": "Business Analysis",
+      "icon": "🔍"
+    },
+    {
+      "title": "RPA Health Check Automation",
+      "subtitle": "IBM — Azure Cloud Automation",
+      "problem": "Manual system health checks were time-consuming, error-prone, and reactive.",
+      "tools": ["RPA","Azure Cloud","IBM WebSphere","IBM DB2"],
+      "insights": ["Mapped all manual steps and identified 12 automatable tasks","Built RPA bots for proactive monitoring with automated alerting","Integrated with Azure for scalable cloud-native execution"],
+      "impact": "Reduced manual effort by 58%, achieved 98% system uptime, global continuity.",
+      "category": "Automation",
+      "icon": "⚙️"
+    }
+  ],
+  "certifications": [
+    {"name": "Professional Scrum Product Owner I (PSPO I)", "issuer": "Scrum.org", "year": "2026", "icon": "🏆"},
+    {"name": "Certified Scrum Master", "issuer": "Coursera", "year": "2025", "icon": "🎯"},
+    {"name": "ITIL® V4 Certification", "issuer": "PeopleCert", "year": "2024", "icon": "📋"},
+    {"name": "Google AI Essentials", "issuer": "Coursera / Google", "year": "2025", "icon": "🤖"},
+    {"name": "IBM Certification — SAP Mobility & Cloud", "issuer": "IBM", "year": "—", "icon": "☁️"},
+    {"name": "Manager's Choice Award", "issuer": "IBM", "year": "2022", "icon": "⭐"}
+  ],
+  "awards": [
+    "🥇 National Finalist (Top 9/953) — IIM Bangalore Analytics & Problem-Solving Business Case Competition, Celonis",
+    "🎬 Winner (3X) — Short Film & Documentary Competitions, 2018"
+  ],
+  "education": [
+    {
+      "degree": "PGPM | Executive MBA",
+      "institution": "Great Lakes Institute of Management, Gurgaon",
+      "year": "Pursuing — 2026",
+      "type": "Postgraduate",
+      "icon": "🎓"
+    },
+    {
+      "degree": "B.Tech | Computer Science Engineering",
+      "institution": "Rajasthan Technical University, Kota",
+      "year": "Graduated — 2019",
+      "type": "Undergraduate",
+      "icon": "📚"
+    }
+  ]
+}
